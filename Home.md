@@ -1,3 +1,3 @@
-## Welcome to the DMAF wiki!
+## Welcome to the DAMF wiki!
 
 Details will come pouring in quite soon...
